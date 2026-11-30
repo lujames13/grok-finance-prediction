@@ -1,0 +1,13 @@
+{
+  "sources": [
+    {
+      "title": "Reuters via Investing.com: Wall Street ends up, led by rebounding Alphabet, other AI stocks",
+      "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-rise-as-ai-trade-steadies-after-volatile-run-5055288"
+    },
+    {
+      "title": "TNW: Asian data centres look to US buyers as US chip rules bite, Bloomberg says",
+      "url": "https://thenextweb.com/news/asia-data-centres-b300-prices-us-buyers-chip-rules"
+    }
+  ],
+  "numbers": "NBIS 11/25 84.99 → 11/27 89.46 → 11/30 95.33（+6.6%）；CRWV 11/30 47.96（約 +8.6%）；QQQ 11/30 658.15（+1.1%）；B300 租金指數約 -7% 至 US$7.19/hr（Liquid Compute via Bloomberg）。"
+}

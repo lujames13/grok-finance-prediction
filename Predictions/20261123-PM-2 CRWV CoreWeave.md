@@ -13,17 +13,17 @@ ref_price: 39.51
 benchmark: QQQ
 benchmark_ref: 608.45
 reasoning_type: beta-direction
-status: open
-result:
-exit_price:
-benchmark_exit:
-stock_return:
-excess_return:
-scored_at:
+status: scored
+result: miss
+exit_price: 47.96
+benchmark_exit: 658.15
+stock_return: 21.39
+excess_return: 13.22
+scored_at: 2026-12-01 08:00
 tags:
 - prediction
 - conf/low
-- pred/open
+- pred/miss
 - market/us
 - dir/down
 - reason/beta-direction
@@ -59,4 +59,10 @@ SemiAnalysis 以 AI 公司營收增速放緩、融資環境收緊（financing ti
 
 ## 結果與檢討
 
-尚未到期計分。
+- 計分時間：2026-12-01 08:00
+- 出場價：47.96；基準出場：QQQ 658.15
+- 個股報酬：21.39%；基準報酬：8.17%
+- 超額報酬（excess return）：13.22%
+- 結果：未中（miss）
+
+看空 CRWV 失敗：從 39.51 漲到 47.96（+21.4%），大幅跑贏 QQQ（+8.2%）。看空高 beta 的 AI neocloud 剛好撞上 AI 反彈週，加上 11/30 前有「保住 Nasdaq-100 席位」的買盤，事件性買盤＋beta 疊加，教訓是：大盤劇烈修正後放空高 beta 名字，風險報酬很差。

@@ -13,17 +13,17 @@ ref_price: 699.33
 benchmark: QQQ
 benchmark_ref: 608.45
 reasoning_type: policy
-status: open
-result:
-exit_price:
-benchmark_exit:
-stock_return:
-excess_return:
-scored_at:
+status: scored
+result: hit
+exit_price: 776.26
+benchmark_exit: 658.15
+stock_return: 11
+excess_return: 2.83
+scored_at: 2026-12-01 08:00
 tags:
 - prediction
 - conf/low
-- pred/open
+- pred/hit
 - market/us
 - dir/up
 - reason/policy
@@ -63,4 +63,10 @@ AP／S&P Global：參院 11/19 以 62–33 通過 Bipartisan American Affordabil
 
 ## 結果與檢討
 
-尚未到期計分。
+- 計分時間：2026-12-01 08:00
+- 出場價：776.26；基準出場：QQQ 658.15
+- 個股報酬：11.00%；基準報酬：8.17%
+- 超額報酬（excess return）：2.83%
+- 結果：命中（hit）
+
+GEV 從 699.33 漲到 776.26（+11.0%），QQQ 同期 +8.2%，超額 +2.8% 命中；但大部分漲幅其實是大盤 beta——11 月底 AI 股集體反彈，GEV 作為高 beta 的 AI 電力股自然跑得更快，純 alpha 只有約 3%。
