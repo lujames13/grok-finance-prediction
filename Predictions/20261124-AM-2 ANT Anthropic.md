@@ -13,17 +13,17 @@ ref_price: 87.64
 benchmark: QQQ
 benchmark_ref: 651.03
 reasoning_type: rotation
-status: open
-result:
-exit_price:
-benchmark_exit:
-stock_return:
-excess_return:
-scored_at:
+status: scored
+result: miss
+exit_price: 110.76
+benchmark_exit: 670.01
+stock_return: 26.38
+excess_return: 23.46
+scored_at: 2026-12-02 08:00
 tags:
 - prediction
 - conf/low
-- pred/open
+- pred/miss
 - market/us
 - dir/down
 - reason/rotation
@@ -59,4 +59,10 @@ CNBC 11/23：Anthropic 上市第三天收跌 1.43%（首日 +17%、週五 -8.5%�
 
 ## 結果與檢討
 
-尚未到期計分。
+- 計分時間：2026-12-02 08:00
+- 出場價：110.76；基準出場：QQQ 670.01
+- 個股報酬：26.38%；基準報酬：2.92%
+- 超額報酬（excess return）：23.46%
+- 結果：未中（miss）
+
+放空剛 IPO 的 Anthropic 失敗：ANT 從 87.64 漲到 110.76（+26.4%），QQQ 只 +2.9%，超額報酬 +23.5%。新股籌碼輕、beta 極高，AI 反彈一啟動（11/27、11/30 各漲約 16%，加上 Amodei 宣布延後預訓練被解讀為降低監管風險）就大幅軋空；「上市後相對弱勢」不足以支撐放空高波動新股。
