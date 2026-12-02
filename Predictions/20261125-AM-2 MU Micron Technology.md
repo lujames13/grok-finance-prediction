@@ -13,17 +13,17 @@ ref_price: 629.79
 benchmark: SOX
 benchmark_ref: 8832.5
 reasoning_type: rotation
-status: open
-result:
-exit_price:
-benchmark_exit:
-stock_return:
-excess_return:
-scored_at:
+status: scored
+result: miss
+exit_price: 719.51
+benchmark_exit: 9626.8
+stock_return: 14.25
+excess_return: 5.25
+scored_at: 2026-12-03 08:00
 tags:
 - prediction
 - conf/low
-- pred/open
+- pred/miss
 - market/us
 - dir/down
 - reason/rotation
@@ -60,4 +60,10 @@ MU 11/24 -11.0%（MarketWatch：BNP 降評）；SanDisk -14%（Yahoo Finance）�
 
 ## 結果與檢討
 
-尚未到期計分。
+- 計分時間：2026-12-03 08:00
+- 出場價：719.51；基準出場：SOX 9,626.8
+- 個股報酬：14.25%；基準報酬：8.99%
+- 超額報酬（excess return）：5.25%
+- 結果：未中（miss）
+
+美光（MU）在 BNP 降評後並未出現「事件後漂移」，反而隨記憶體超級循環敘事強彈 +14.2%，跑贏費半（SOX）約 5.3 個百分點。降評的單日 -11% 已過度反應，加上 CEO 喊缺貨到 2028、即將啟動的 351.6 億美元庫藏股，基本面消息蓋過賣方意見；教訓：單日大跌後的「順勢放空」最容易被均值回歸打臉。

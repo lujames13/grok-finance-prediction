@@ -13,17 +13,17 @@ ref_price: 54.8
 benchmark: SOX
 benchmark_ref: 8832.5
 reasoning_type: counterparty
-status: open
-result:
-exit_price:
-benchmark_exit:
-stock_return:
-excess_return:
-scored_at:
+status: scored
+result: hit
+exit_price: 60.5
+benchmark_exit: 9626.8
+stock_return: 10.4
+excess_return: 1.41
+scored_at: 2026-12-03 08:00
 tags:
 - prediction
 - conf/low
-- pred/open
+- pred/hit
 - market/us
 - dir/up
 - reason/counterparty
@@ -61,4 +61,10 @@ USTR 301 產能過剩調查即將公布（Investing.com / 公視）；Yahoo Fina
 
 ## 結果與檢討
 
-尚未到期計分。
+- 計分時間：2026-12-03 08:00
+- 出場價：60.5；基準出場：SOX 9,626.8
+- 個股報酬：10.40%；基準報酬：8.99%
+- 超額報酬（excess return）：1.41%
+- 結果：命中（hit）
+
+Intel 上漲 10.4%、費半 +9.0%，超額報酬約 +1.4%，方向命中但大部分漲幅來自半導體整體反彈（beta）。「美國本土晶圓廠受惠關稅」的差異只貢獻約 1–2 個百分點，屬於小幅、可能帶運氣成分的勝利。
