@@ -13,17 +13,17 @@ ref_price: 273.1
 benchmark: QQQ
 benchmark_ref: 633.93
 reasoning_type: rotation
-status: open
-result:
-exit_price:
-benchmark_exit:
-stock_return:
-excess_return:
-scored_at:
+status: scored
+result: hit
+exit_price: 291.71
+benchmark_exit: 672.16
+stock_return: 6.81
+excess_return: 0.78
+scored_at: 2026-12-04 08:00
 tags:
 - prediction
 - conf/low
-- pred/open
+- pred/hit
 - market/us
 - dir/up
 - reason/rotation
@@ -61,4 +61,10 @@ Fed 12月升息機率（約93%）推升殖利率、大型成長股整體估值�
 
 ## 結果與檢討
 
-尚未到期計分。
+- 計分時間：2026-12-04 08:00
+- 出場價：291.71；基準出場：QQQ 672.16
+- 個股報酬：6.81%；基準報酬：6.03%
+- 超額報酬（excess return）：0.78%
+- 結果：命中（hit）
+
+命中但超額報酬只有約 +0.8%：GOOGL 這段 +6.8% 大部分是大盤 beta（QQQ 同期 +6.0%），TPU 題材在 11/30 衝到 295 後就回落，真正的 alpha 很薄，低信心是合理的。

@@ -13,5 +13,6 @@
       "url": "https://www.cnbc.com/2026/11/26/nvidia-market-governance-risk.html"
     }
   ],
-  "numbers": "GOOGL 11/25 收273.10（-2.1%）；QQQ 633.93。美股11/26感恩節休市，11/27半日盤（1:00pm ET收）；11/26晚間 S&P期貨+0.7%、Nasdaq-100期貨+0.6%（CNBC）。Polymarket 12月FOMC升息25bp機率約93%（X News彙整，未獨立查證）。"
+  "numbers": "GOOGL 11/25 收273.10（-2.1%）；QQQ 633.93。美股11/26感恩節休市，11/27半日盤（1:00pm ET收）；11/26晚間 S&P期貨+0.7%、Nasdaq-100期貨+0.6%（CNBC）。Polymarket 12月FOMC升息25bp機率約93%（X News彙整，未獨立查證）。",
+  "lesson": "命中但超額報酬只有約 +0.8%：GOOGL 這段 +6.8% 大部分是大盤 beta（QQQ 同期 +6.0%），TPU 題材在 11/30 衝到 295 後就回落，真正的 alpha 很薄，低信心是合理的。"
 }

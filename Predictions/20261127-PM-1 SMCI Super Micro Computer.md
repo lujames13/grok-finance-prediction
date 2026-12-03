@@ -13,17 +13,17 @@ ref_price: 23.31
 benchmark: QQQ
 benchmark_ref: 633.93
 reasoning_type: policy
-status: open
-result:
-exit_price:
-benchmark_exit:
-stock_return:
-excess_return:
-scored_at:
+status: scored
+result: miss
+exit_price: 25.93
+benchmark_exit: 672.16
+stock_return: 11.24
+excess_return: 5.21
+scored_at: 2026-12-04 08:00
 tags:
 - prediction
 - conf/low
-- pred/open
+- pred/miss
 - market/us
 - dir/down
 - reason/policy
@@ -61,4 +61,10 @@ Reuters 轉述 FT（11/26）：輝達通知 Dell、Supermicro 等夥伴停止出
 
 ## 結果與檢討
 
-尚未到期計分。
+- 計分時間：2026-12-04 08:00
+- 出場價：25.93；基準出場：QQQ 672.16
+- 個股報酬：11.24%；基準報酬：6.03%
+- 超額報酬（excess return）：5.21%
+- 結果：未中（miss）
+
+失準：輝達要求暫停出貨的報導屬已知利空，後續 AI 伺服器族群隨費半大反彈，SMCI 這種低價、高 beta 股反而 +11%（QQQ +6%）。教訓：在空頭報導後追空高 beta 股，若大盤反轉，beta 會吃掉整個論點。
