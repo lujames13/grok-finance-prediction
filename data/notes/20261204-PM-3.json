@@ -1,0 +1,17 @@
+{
+  "sources": [
+    {
+      "title": "OpenAI Revenue Stalling? WSJ Report Revives AI Fears（IBD）",
+      "url": "https://www.investors.com/news/technology/openai-revenue-stalling-wsj-report-revives-ai-fears/"
+    },
+    {
+      "title": "Gemini 4 Neon has Google going from cooked to cooking（9to5Google）",
+      "url": "https://9to5google.com/2026/12/03/gemini-4-neon-has-google-going-from-cooked-to-cooking/"
+    },
+    {
+      "title": "Google Overtook Anthropic in AI Model Spending on OpenRouter（Yahoo Finance）",
+      "url": "https://finance.yahoo.com/technology/ai/articles/google-overtook-anthropic-ai-model-201617821.html"
+    }
+  ],
+  "numbers": "GOOGL 12/3 收 291.71（12/1 299.98）；QQQ 12/3 收 672.16；WSJ 報導後那指期 12/4 亞洲時段跌 1.6–2%；Google 在 OpenRouter 的 Google+Anthropic 合計支出占 51.5%。"
+}
