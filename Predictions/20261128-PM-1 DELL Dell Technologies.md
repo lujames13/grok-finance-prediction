@@ -13,17 +13,17 @@ ref_price: 316.96
 benchmark: QQQ
 benchmark_ref: 650.99
 reasoning_type: policy
-status: open
-result:
-exit_price:
-benchmark_exit:
-stock_return:
-excess_return:
-scored_at:
+status: scored
+result: miss
+exit_price: 355.17
+benchmark_exit: 654.41
+stock_return: 12.06
+excess_return: 11.53
+scored_at: 2026-12-05 08:00
 tags:
 - prediction
 - conf/low
-- pred/open
+- pred/miss
 - market/us
 - dir/down
 - reason/policy
@@ -61,4 +61,10 @@ TechCrunch/DCD 11/26–27 轉述 WSJ、FT：Nvidia 要求 Dell、Super Micro 暫
 
 ## 結果與檢討
 
-尚未到期計分。
+- 計分時間：2026-12-05 08:00
+- 出場價：355.17；基準出場：QQQ 654.41
+- 個股報酬：12.06%；基準報酬：0.53%
+- 超額報酬（excess return）：11.53%
+- 結果：未中（miss）
+
+預測 Dell 因輝達要求而受壓，但 12/1～12/3 Dell 連漲到 376，雖 12/4 回落 5.6% 仍較基準 +12%。教訓：媒體報導的「供應鏈摩擦」敵不過 AI 伺服器出貨與財報動能，對有強烈正向動能的股票做空方向預測要更保守。

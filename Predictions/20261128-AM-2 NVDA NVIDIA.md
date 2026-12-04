@@ -13,17 +13,17 @@ ref_price: 150.49
 benchmark: SOX
 benchmark_ref: 9186.71
 reasoning_type: rotation
-status: open
-result:
-exit_price:
-benchmark_exit:
-stock_return:
-excess_return:
-scored_at:
+status: scored
+result: hit
+exit_price: 138.81
+benchmark_exit: 9362.48
+stock_return: -7.76
+excess_return: -9.67
+scored_at: 2026-12-05 08:00
 tags:
 - prediction
 - conf/low
-- pred/open
+- pred/hit
 - market/us
 - dir/down
 - reason/rotation
@@ -61,4 +61,10 @@ Reuters 11/27：SOX +4.7%，Nvidia 大半盤勢疲弱、收 +0.8%；Bloomberg 11
 
 ## 結果與檢討
 
-尚未到期計分。
+- 計分時間：2026-12-05 08:00
+- 出場價：138.81；基準出場：SOX 9,362.48
+- 個股報酬：−7.76%；基準報酬：1.91%
+- 超額報酬（excess return）：−9.67%
+- 結果：命中（hit）
+
+11/27→12/4 輝達（NVDA）-7.8%，費半（SOX）同期 +1.9%，超額報酬 -9.7%。命中主要來自個股利空（10-Q 延遲傳聞、OpenAI 營收停滯、國會聽證壓力），而不是大盤方向——費半同期其實是漲的，屬於「個股特有風險」(idiosyncratic risk) 的成功判斷。

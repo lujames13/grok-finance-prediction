@@ -13,17 +13,17 @@ ref_price: 312.34
 benchmark: SOX
 benchmark_ref: 9186.71
 reasoning_type: counterparty
-status: open
-result:
-exit_price:
-benchmark_exit:
-stock_return:
-excess_return:
-scored_at:
+status: scored
+result: flat
+exit_price: 317.18
+benchmark_exit: 9362.48
+stock_return: 1.55
+excess_return: -0.36
+scored_at: 2026-12-05 08:00
 tags:
 - prediction
 - conf/low
-- pred/open
+- pred/flat
 - market/us
 - dir/up
 - reason/counterparty
@@ -61,4 +61,10 @@ Nvidia 聽證順利、利空出盡使 NVDA 領漲 SOX；Marvell 12/1 財報不�
 
 ## 結果與檢討
 
-尚未到期計分。
+- 計分時間：2026-12-05 08:00
+- 出場價：317.18；基準出場：SOX 9,362.48
+- 個股報酬：1.55%；基準報酬：1.91%
+- 超額報酬（excess return）：−0.36%
+- 結果：持平（flat）
+
+博通（AVGO）+1.6% vs 費半 +1.9%，超額 -0.4%，落在 ±0.5% 內判為 flat。ASIC 替代輝達的邏輯在 12/1～12/3 有短暫表現（AVGO 一度到 344），但 12/4 AI 全面賣壓時一起跌 7.8%，說明在系統性 AI 恐慌下 ASIC 並不能避險。
