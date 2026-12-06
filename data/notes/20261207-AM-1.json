@@ -1,0 +1,17 @@
+{
+  "sources": [
+    {
+      "title": "台灣50指數成分股調整 新增台塑剔除京元電（中央社）",
+      "url": "https://www.cna.com.tw/news/afe/202612040231.aspx"
+    },
+    {
+      "title": "0050納台塑、刪京元電，0056增緯穎等，12/18收盤後生效（財訊快報／Yahoo）",
+      "url": "https://tw.stock.yahoo.com/news/0050%E7%B4%8D%E5%8F%B0%E5%A1%91-%E5%88%AA%E4%BA%AC%E5%85%83%E9%9B%BB-0056%E5%A2%9E%E7%B7%AF%E7%A9%8E%E7%AD%89-%E5%88%AA%E8%81%AF%E7%99%BC%E7%A7%91%E7%AD%89-12-085948925.html"
+    },
+    {
+      "title": "2026-12-07 早報（鉅亨號）",
+      "url": "https://hao.cnyes.com/post/281852"
+    }
+  ],
+  "numbers": "台塑收盤：11/20 56.1、11/30 62.5、12/1 63.3、12/2 61.4、12/3 63.0、12/4 61.4；0050 12/4 收 96.40；生效日 12/18 收盤。資料來源 Yahoo Finance via fetch_prices.py，2026-12-07 07:45 台北時間擷取。"
+}
