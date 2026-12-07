@@ -13,17 +13,17 @@ ref_price: 258.74
 benchmark: QQQ
 benchmark_ref: 658.15
 reasoning_type: rotation
-status: open
-result:
-exit_price:
-benchmark_exit:
-stock_return:
-excess_return:
-scored_at:
+status: scored
+result: hit
+exit_price: 255.26
+benchmark_exit: 644.16
+stock_return: -1.34
+excess_return: 0.78
+scored_at: 2026-12-08 07:50
 tags:
 - prediction
 - conf/low
-- pred/open
+- pred/hit
 - market/us
 - dir/up
 - reason/rotation
@@ -61,4 +61,10 @@ re:Invent 只重申 2027 年底時程、無客戶／規格（sell the news）；
 
 ## 結果與檢討
 
-尚未到期計分。
+- 計分時間：2026-12-08 07:50
+- 出場價：255.26；基準出場：QQQ 644.16
+- 個股報酬：−1.34%；基準報酬：−2.13%
+- 超額報酬（excess return）：0.78%
+- 結果：命中（hit）
+
+命中但要打折：AMZN -1.34% vs QQQ -2.13%，超額 +0.78%。re:Invent 沒有出現 Trainium 重估，跑贏主要來自 AI 硬體股崩跌時大型平台股相對抗跌（低 beta 效應），不是論點本身。

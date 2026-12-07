@@ -9,5 +9,6 @@
       "url": "https://thenextweb.com/news/asia-data-centres-b300-prices-us-buyers-chip-rules"
     }
   ],
-  "numbers": "NBIS 11/25 84.99 → 11/27 89.46 → 11/30 95.33（+6.6%）；CRWV 11/30 47.96（約 +8.6%）；QQQ 11/30 658.15（+1.1%）；B300 租金指數約 -7% 至 US$7.19/hr（Liquid Compute via Bloomberg）。"
+  "numbers": "NBIS 11/25 84.99 → 11/27 89.46 → 11/30 95.33（+6.6%）；CRWV 11/30 47.96（約 +8.6%）；QQQ 11/30 658.15（+1.1%）；B300 租金指數約 -7% 至 US$7.19/hr（Liquid Compute via Bloomberg）。",
+  "lesson": "結果 flat：NBIS -1.70% vs QQQ -2.13%，超額只有 +0.43%。高 beta 的 neocloud 在大盤下跌中理應跌更多，但期間先暴衝到 114.85 再崩回，路徑極不穩；押「事件性買盤消失」的時間點太模糊，下次這類高 beta 股做空要設更短期限或改用 SOX/同業當基準。"
 }

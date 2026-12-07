@@ -13,17 +13,17 @@ ref_price: 95.33
 benchmark: QQQ
 benchmark_ref: 658.15
 reasoning_type: rotation
-status: open
-result:
-exit_price:
-benchmark_exit:
-stock_return:
-excess_return:
-scored_at:
+status: scored
+result: flat
+exit_price: 93.71
+benchmark_exit: 644.16
+stock_return: -1.7
+excess_return: 0.43
+scored_at: 2026-12-08 07:50
 tags:
 - prediction
 - conf/low
-- pred/open
+- pred/flat
 - market/us
 - dir/down
 - reason/rotation
@@ -60,4 +60,10 @@ Nebius 宣布新的大型算力合約或財測上修；AI 股全面續噴（高 
 
 ## 結果與檢討
 
-尚未到期計分。
+- 計分時間：2026-12-08 07:50
+- 出場價：93.71；基準出場：QQQ 644.16
+- 個股報酬：−1.70%；基準報酬：−2.13%
+- 超額報酬（excess return）：0.43%
+- 結果：持平（flat）
+
+結果 flat：NBIS -1.70% vs QQQ -2.13%，超額只有 +0.43%。高 beta 的 neocloud 在大盤下跌中理應跌更多，但期間先暴衝到 114.85 再崩回，路徑極不穩；押「事件性買盤消失」的時間點太模糊，下次這類高 beta 股做空要設更短期限或改用 SOX/同業當基準。
