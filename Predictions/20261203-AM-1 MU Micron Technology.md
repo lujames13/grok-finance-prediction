@@ -13,17 +13,17 @@ ref_price: 719.51
 benchmark: SOX
 benchmark_ref: 9626.8
 reasoning_type: rotation
-status: open
-result:
-exit_price:
-benchmark_exit:
-stock_return:
-excess_return:
-scored_at:
+status: scored
+result: hit
+exit_price: 739.08
+benchmark_exit: 9228.14
+stock_return: 2.72
+excess_return: 6.86
+scored_at: 2026-12-10 08:00
 tags:
 - prediction
 - conf/low-medium
-- pred/open
+- pred/hit
 - market/us
 - dir/up
 - reason/rotation
@@ -61,4 +61,10 @@ Fed 12/9–10 升息預期升級為 50bp、10 年期殖利率續創高使高 bet
 
 ## 結果與檢討
 
-尚未到期計分。
+- 計分時間：2026-12-10 08:00
+- 出場價：739.08；基準出場：SOX 9,228.14
+- 個股報酬：2.72%；基準報酬：−4.14%
+- 超額報酬（excess return）：6.86%
+- 結果：命中（hit）
+
+命中。美光在 12/9 CHIPS 法案庫藏股限制解除當天大漲 11.1%，收 739.08，5 日個股 +2.72%，同期費半 −4.14%，超額 +6.86%。當初押的「公司自家買盤」催化劑準時兌現；期間費半大跌，代表超額主要來自個股事件，不是大盤 beta。提醒：美光這天的漲幅集中在最後一天，若回購實際執行不如預期，這類事件型漲勢容易回吐。
