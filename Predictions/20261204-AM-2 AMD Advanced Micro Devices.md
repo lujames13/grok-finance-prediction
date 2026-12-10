@@ -13,17 +13,17 @@ ref_price: 490.43
 benchmark: SOX
 benchmark_ref: 10002.29
 reasoning_type: counterparty
-status: open
-result:
-exit_price:
-benchmark_exit:
-stock_return:
-excess_return:
-scored_at:
+status: scored
+result: miss
+exit_price: 407.45
+benchmark_exit: 8794.95
+stock_return: -16.92
+excess_return: -4.85
+scored_at: 2026-12-11 08:00
 tags:
 - prediction
 - conf/low
-- pred/open
+- pred/miss
 - market/us
 - dir/up
 - reason/counterparty
@@ -62,4 +62,10 @@ AMD 12/2 457.75 → 12/3 490.43（+7.1%）；NVDA 12/3 收 150.57（-0.76%，盤
 
 ## 結果與檢討
 
-尚未到期計分。
+- 計分時間：2026-12-11 08:00
+- 出場價：407.45；基準出場：SOX 8,794.95
+- 個股報酬：−16.92%；基準報酬：−12.07%
+- 超額報酬（excess return）：−4.85%
+- 結果：未中（miss）
+
+未中。AMD 從 490.43 跌到 407.45（−16.92%），費半 −12.07%，超額 −4.85%。原本假設輝達的治理與出口爭議會讓資金轉去 AMD，但 12/10 的賣壓是 AI 融資與升息的系統性風險，替代 GPU 沒有被當成避風港，AMD 單日 −6.94%，跌得比費半更多。對手方輪動在系統性殺盤時失效。

@@ -13,17 +13,17 @@ ref_price: 271.62
 benchmark: QQQ
 benchmark_ref: 672.16
 reasoning_type: rotation
-status: open
-result:
-exit_price:
-benchmark_exit:
-stock_return:
-excess_return:
-scored_at:
+status: scored
+result: hit
+exit_price: 234.57
+benchmark_exit: 632.6
+stock_return: -13.64
+excess_return: -7.75
+scored_at: 2026-12-11 08:00
 tags:
 - prediction
 - conf/low
-- pred/open
+- pred/hit
 - market/us
 - dir/down
 - reason/rotation
@@ -61,4 +61,10 @@ CRWD 收盤 11/27 217.20 → 12/2 239.25 → 12/3 271.62（單日 +13.5%，5 日
 
 ## 結果與檢討
 
-尚未到期計分。
+- 計分時間：2026-12-11 08:00
+- 出場價：234.57；基準出場：QQQ 632.6
+- 個股報酬：−13.64%；基準報酬：−5.89%
+- 超額報酬（excess return）：−7.75%
+- 結果：命中（hit）
+
+命中。CRWD 從 271.62 跌到 234.57（−13.64%），QQQ 同期 −5.89%，超額 −7.75%。12/3 後量子加密題材造成的單日暴漲，後來被獲利了結吐回；12/10 大盤因升息與 AI 融資疑慮再跌，高 beta 的資安股跌得比 QQQ 更多。大盤方向（beta）解釋了約 6 個百分點的跌幅，剩下的超額才是題材退潮本身。

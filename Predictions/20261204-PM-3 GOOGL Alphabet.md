@@ -13,17 +13,17 @@ ref_price: 291.71
 benchmark: QQQ
 benchmark_ref: 672.16
 reasoning_type: rotation
-status: open
-result:
-exit_price:
-benchmark_exit:
-stock_return:
-excess_return:
-scored_at:
+status: scored
+result: miss
+exit_price: 271.98
+benchmark_exit: 632.6
+stock_return: -6.76
+excess_return: -0.88
+scored_at: 2026-12-11 08:00
 tags:
 - prediction
 - conf/low
-- pred/open
+- pred/miss
 - market/us
 - dir/up
 - reason/rotation
@@ -61,4 +61,10 @@ GOOGL 12/3 收 291.71（12/1 299.98）；QQQ 12/3 收 672.16；WSJ 報導後那�
 
 ## 結果與檢討
 
-尚未到期計分。
+- 計分時間：2026-12-11 08:00
+- 出場價：271.98；基準出場：QQQ 632.6
+- 個股報酬：−6.76%；基準報酬：−5.89%
+- 超額報酬（excess return）：−0.88%
+- 結果：未中（miss）
+
+未中。GOOGL 從 291.71 跌到 271.98（−6.76%），QQQ −5.89%，超額 −0.88%。想賭 OpenAI 營收疑慮的對手方是 Google，但 12/10 市場賣的是整個 AI 資本支出與融資鏈，大型科技一起被降評價，Google 沒有相對抗跌。
