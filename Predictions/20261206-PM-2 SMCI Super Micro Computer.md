@@ -13,17 +13,17 @@ ref_price: 24.53
 benchmark: SOX
 benchmark_ref: 9362.48
 reasoning_type: rotation
-status: open
-result:
-exit_price:
-benchmark_exit:
-stock_return:
-excess_return:
-scored_at:
+status: scored
+result: hit
+exit_price: 21.58
+benchmark_exit: 9167.84
+stock_return: -12.03
+excess_return: -9.95
+scored_at: 2026-12-12 07:55
 tags:
 - prediction
 - conf/low
-- pred/open
+- pred/hit
 - market/us
 - dir/down
 - reason/rotation
@@ -61,4 +61,10 @@ SMCI 收盤：12/3 25.93 → 12/4 24.53（-5.4%）；SOX 12/4 9362.48（-6.40%�
 
 ## 結果與檢討
 
-尚未到期計分。
+- 計分時間：2026-12-12 07:55
+- 出場價：21.58；基準出場：SOX 9,167.84
+- 個股報酬：−12.03%；基準報酬：−2.08%
+- 超額報酬（excess return）：−9.95%
+- 結果：命中（hit）
+
+命中。美超微 5 日 −12.0%，費半 −2.1%，超額約 −10%。二線伺服器客戶加上 AI 資料中心融資疑慮（Nscale 暫停工程）讓高貝他、低毛利的組裝廠跌得最兇；大盤方向只解釋一小部分。

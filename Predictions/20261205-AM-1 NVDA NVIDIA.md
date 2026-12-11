@@ -13,17 +13,17 @@ ref_price: 138.81
 benchmark: SOX
 benchmark_ref: 9362.48
 reasoning_type: rotation
-status: open
-result:
-exit_price:
-benchmark_exit:
-stock_return:
-excess_return:
-scored_at:
+status: scored
+result: hit
+exit_price: 127.53
+benchmark_exit: 9167.84
+stock_return: -8.13
+excess_return: -6.05
+scored_at: 2026-12-12 07:55
 tags:
 - prediction
 - conf/low
-- pred/open
+- pred/hit
 - market/us
 - dir/down
 - reason/rotation
@@ -60,4 +60,10 @@ NVDA 12/3 收 150.57 → 12/4 收 138.81（-7.8%），盤中低 136.51；SOX 100
 
 ## 結果與檢討
 
-尚未到期計分。
+- 計分時間：2026-12-12 07:55
+- 出場價：127.53；基準出場：SOX 9,167.84
+- 個股報酬：−8.13%；基準報酬：−2.08%
+- 超額報酬（excess return）：−6.05%
+- 結果：命中（hit）
+
+命中。輝達 5 日 −8.1%，費半（SOX）只跌 −2.1%，超額報酬（excess return）約 −6%，主要是個股特有風險（10-Q 延遲、黃仁勳遭國會與投資人檢視、可能罰款）造成，而不是整體半導體的貝他（beta）。治理類利空在短期內會一再被消化，不會一天就結束。

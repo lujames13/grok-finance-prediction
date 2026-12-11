@@ -13,17 +13,17 @@ ref_price: 97.52
 benchmark: QQQ
 benchmark_ref: 654.41
 reasoning_type: rotation
-status: open
-result:
-exit_price:
-benchmark_exit:
-stock_return:
-excess_return:
-scored_at:
+status: scored
+result: miss
+exit_price: 97.18
+benchmark_exit: 640.57
+stock_return: -0.35
+excess_return: 1.77
+scored_at: 2026-12-12 07:55
 tags:
 - prediction
 - conf/low
-- pred/open
+- pred/miss
 - market/us
 - dir/down
 - reason/rotation
@@ -60,4 +60,10 @@ OpenAI 出面反駁或宣布大額融資、Oracle 財報（通常 12 月中旬�
 
 ## 結果與檢討
 
-尚未到期計分。
+- 計分時間：2026-12-12 07:55
+- 出場價：97.18；基準出場：QQQ 640.57
+- 個股報酬：−0.35%；基準報酬：−2.11%
+- 超額報酬（excess return）：1.77%
+- 結果：未中（miss）
+
+看錯。甲骨文 5 日只跌 −0.35%，QQQ 跌 −2.1%，反而相對抗跌。股價先前已大幅修正，加上財報（12/14 盤後）落在預測區間之外，期間缺少新的利空催化劑。教訓：已被殺很多的股票在財報前常會止穩，看空需要區間內有明確事件。

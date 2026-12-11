@@ -13,17 +13,17 @@ ref_price: 317.18
 benchmark: SOX
 benchmark_ref: 9362.48
 reasoning_type: counterparty
-status: open
-result:
-exit_price:
-benchmark_exit:
-stock_return:
-excess_return:
-scored_at:
+status: scored
+result: hit
+exit_price: 350.8
+benchmark_exit: 9167.84
+stock_return: 10.6
+excess_return: 12.68
+scored_at: 2026-12-12 07:55
 tags:
 - prediction
 - conf/low
-- pred/open
+- pred/hit
 - market/us
 - dir/up
 - reason/counterparty
@@ -61,4 +61,10 @@ AVGO 12/3 收 344.08 → 12/4 收 317.18（-7.8%）；SOX 9362.48；財報 12/9 
 
 ## 結果與檢討
 
-尚未到期計分。
+- 計分時間：2026-12-12 07:55
+- 出場價：350.8；基準出場：SOX 9,167.84
+- 個股報酬：10.60%；基準報酬：−2.08%
+- 超額報酬（excess return）：12.68%
+- 結果：命中（hit）
+
+命中，而且幅度很大（超額約 +12.7%）。博通 12/9 財報 AI 晶片營收 223 億美元（+245%），並把 FY2027 AI 目標從 1,150 億上調到 1,250 億美元；資金從治理有疑慮的 GPU 轉向客製化 ASIC 的對手方推理成立。這筆主要是財報催化劑，不是大盤方向。
