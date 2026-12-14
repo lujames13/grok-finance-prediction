@@ -13,17 +13,17 @@ ref_price: 146.71
 benchmark: SOX
 benchmark_ref: 8991.85
 reasoning_type: rotation
-status: open
-result:
-exit_price:
-benchmark_exit:
-stock_return:
-excess_return:
-scored_at:
+status: scored
+result: hit
+exit_price: 147.51
+benchmark_exit: 8886.08
+stock_return: 0.55
+excess_return: 1.72
+scored_at: 2026-12-15 08:00
 tags:
 - prediction
 - conf/low
-- pred/open
+- pred/hit
 - market/us
 - dir/up
 - reason/rotation
@@ -60,4 +60,10 @@ Semafor（12/8）：部分輝達董事希望延後 10-Q；博通將在美東 12/
 
 ## 結果與檢討
 
-尚未到期計分。
+- 計分時間：2026-12-15 08:00
+- 出場價：147.51；基準出場：SOX 8,886.08
+- 個股報酬：0.55%；基準報酬：−1.18%
+- 超額報酬（excess return）：1.72%
+- 結果：命中（hit）
+
+命中：輝達治理與出口調查期間，費半 −1.2%，Marvell 小漲 0.5%，ASIC 族群相對抗跌，符合「GPU 疑慮 → 資金轉向客製化 ASIC」的對手方推理。絕對報酬接近持平，主要贏在費半下跌。

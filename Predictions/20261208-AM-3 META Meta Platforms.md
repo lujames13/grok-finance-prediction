@@ -13,17 +13,17 @@ ref_price: 650.6
 benchmark: QQQ
 benchmark_ref: 644.16
 reasoning_type: rotation
-status: open
-result:
-exit_price:
-benchmark_exit:
-stock_return:
-excess_return:
-scored_at:
+status: scored
+result: hit
+exit_price: 659.14
+benchmark_exit: 631.8
+stock_return: 1.31
+excess_return: 3.23
+scored_at: 2026-12-15 08:00
 tags:
 - prediction
 - conf/low-medium
-- pred/open
+- pred/hit
 - market/us
 - dir/up
 - reason/rotation
@@ -60,4 +60,10 @@ Meta 宣布再上修 CapEx 或大型 AI 基建合約（市場回頭擔心花太�
 
 ## 結果與檢討
 
-尚未到期計分。
+- 計分時間：2026-12-15 08:00
+- 出場價：659.14；基準出場：QQQ 631.8
+- 個股報酬：1.31%；基準報酬：−1.92%
+- 超額報酬（excess return）：3.23%
+- 結果：命中（hit）
+
+命中但多半靠時點：META 12/11 單日大漲約 5.9% 把超額拉開，12/14 又跌 4%；同期 QQQ −1.9%（大盤偏空 beta 幫了相對報酬）。「資金從 AI 賣方換到 AI 用戶端」的方向對，但波動大，信心中低合理。
