@@ -4,6 +4,7 @@
 Usage:
   uv run scripts/ma_levels.py            # 0050, last 14 months
   uv run scripts/ma_levels.py 2330 --months 14
+  uv run scripts/ma_levels.py 0050 --add 2026-12-14=87.05   # patch today's close
 
 Pulls TWSE STOCK_DAY month by month (official closes). Months that fail are
 patched from Yahoo Finance daily closes. Standard library only.
@@ -56,6 +57,8 @@ def main() -> None:
     p = argparse.ArgumentParser()
     p.add_argument("stock", nargs="?", default="0050")
     p.add_argument("--months", type=int, default=14)
+    p.add_argument("--add", action="append", default=[], metavar="YYYY-MM-DD=PRICE",
+                   help="patch a missing day (e.g. today's TWSE MIS 13:30 close before STOCK_DAY publishes)")
     a = p.parse_args()
     today = dt.date.today()
     closes: dict[str, float] = {}
@@ -83,10 +86,16 @@ def main() -> None:
                     patched += 1
         except Exception as e:
             print("yahoo patch failed:", e)
+    manual = 0
+    for item in a.add:
+        k, v = item.split("=")
+        if k not in closes:
+            closes[k] = float(v)
+            manual += 1
     days = sorted(closes)
     px = [closes[d] for d in days]
     last = px[-1]
-    print(f"{a.stock} official closes: {len(days)} days ({days[0]}..{days[-1]}); patched from Yahoo: {patched} (months {failed})")
+    print(f"{a.stock} official closes: {len(days)} days ({days[0]}..{days[-1]}); patched from Yahoo: {patched} (months {failed}); manual --add: {manual}")
     print(f"last close {days[-1]}: {last}")
     for n in (5, 20, 60, 120, 240):
         if len(px) >= n:
