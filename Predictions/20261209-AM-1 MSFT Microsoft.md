@@ -13,17 +13,17 @@ ref_price: 476.88
 benchmark: QQQ
 benchmark_ref: 649.73
 reasoning_type: counterparty
-status: open
-result:
-exit_price:
-benchmark_exit:
-stock_return:
-excess_return:
-scored_at:
+status: scored
+result: miss
+exit_price: 422.28
+benchmark_exit: 626.53
+stock_return: -11.45
+excess_return: -7.88
+scored_at: 2026-12-16 07:55
 tags:
 - prediction
 - conf/low-medium
-- pred/open
+- pred/miss
 - market/us
 - dir/up
 - reason/counterparty
@@ -61,4 +61,10 @@ MSFT 458.57（12/7 收盤）→ 476.88（12/8 收盤，+3.99%）；QQQ 644.16 �
 
 ## 結果與檢討
 
-尚未到期計分。
+- 計分時間：2026-12-16 07:55
+- 出場價：422.28；基準出場：QQQ 626.53
+- 個股報酬：−11.45%；基準報酬：−3.57%
+- 超額報酬（excess return）：−7.88%
+- 結果：未中（miss）
+
+看錯。原本押輪動到軟體大型股（微軟），但這週是整個科技股被升息與 AI 資本支出疑慮重新定價，微軟跌 11.5% 遠比 QQQ 的 −3.6% 重；大盤方向只解釋約三成跌幅，其餘是微軟自身作為 AI 大投資方被賣。教訓：『大盤漲、半導體跌』的輪動訊號在利率走升時很快失效，低中信心偏高了。

@@ -13,17 +13,17 @@ ref_price: 43.93
 benchmark: QQQ
 benchmark_ref: 632.6
 reasoning_type: counterparty
-status: open
-result:
-exit_price:
-benchmark_exit:
-stock_return:
-excess_return:
-scored_at:
+status: scored
+result: hit
+exit_price: 41.24
+benchmark_exit: 626.53
+stock_return: -6.12
+excess_return: -5.16
+scored_at: 2026-12-16 07:55
 tags:
 - prediction
 - conf/low-medium
-- pred/open
+- pred/hit
 - market/us
 - dir/down
 - reason/counterparty
@@ -61,4 +61,10 @@ Nscale 或貸款方澄清融資只是短期延遲、工程很快恢復；CoreWea
 
 ## 結果與檢討
 
-尚未到期計分。
+- 計分時間：2026-12-16 07:55
+- 出場價：41.24；基準出場：QQQ 626.53
+- 個股報酬：−6.12%；基準報酬：−0.96%
+- 超額報酬（excess return）：−5.16%
+- 結果：命中（hit）
+
+命中。Nscale 停工引發的『AI 資料中心融資』疑慮持續發酵，CoreWeave 三天跌 6.1%，比 QQQ 的 −1.0% 多跌約 5 個百分點，大部分是個股（高槓桿 neocloud）因素而非大盤 beta。12/15 當天 CRWV 反彈 4%，顯示這類股波動大，3 天短期限的命中有運氣成分。
