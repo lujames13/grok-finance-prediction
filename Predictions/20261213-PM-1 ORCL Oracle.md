@@ -13,17 +13,17 @@ ref_price: 97.18
 benchmark: QQQ
 benchmark_ref: 640.57
 reasoning_type: dilution
-status: open
-result:
-exit_price:
-benchmark_exit:
-stock_return:
-excess_return:
-scored_at:
+status: scored
+result: miss
+exit_price: 112.42
+benchmark_exit: 638.94
+stock_return: 15.68
+excess_return: 15.94
+scored_at: 2026-12-17 07:55
 tags:
 - prediction
 - conf/low
-- pred/open
+- pred/miss
 - market/us
 - dir/down
 - reason/dilution
@@ -61,4 +61,10 @@ ORCL 收盤 97.18 (2026-12-11)；QQQ 640.57 (2026-12-11)。財報 12/14 美東�
 
 ## 結果與檢討
 
-尚未到期計分。
+- 計分時間：2026-12-17 07:55
+- 出場價：112.42；基準出場：QQQ 638.94
+- 個股報酬：15.68%；基準報酬：−0.25%
+- 超額報酬（excess return）：15.94%
+- 結果：未中（miss）
+
+看錯方向：甲骨文財報後連漲（98.6→108.3→112.4，+15.7%），市場選擇相信剩餘履約義務（RPO）與雲端成長，而不是融資風險；QQQ 同期 −0.3%，幾乎全是個股超額，不是大盤 beta。股價已從高點跌 61%、空頭部位擁擠時，財報只要不爆雷就容易軋空——這正是當初寫的失效條件，信心『低』是對的，但下次這類『跌深＋財報』組合不該押空。
