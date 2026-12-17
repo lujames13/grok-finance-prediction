@@ -13,17 +13,17 @@ ref_price: 170.46
 benchmark: SOX
 benchmark_ref: 8794.95
 reasoning_type: beta-direction
-status: open
-result:
-exit_price:
-benchmark_exit:
-stock_return:
-excess_return:
-scored_at:
+status: scored
+result: hit
+exit_price: 190.33
+benchmark_exit: 10180.03
+stock_return: 11.66
+excess_return: -4.09
+scored_at: 2026-12-18 07:55
 tags:
 - prediction
 - conf/low
-- pred/open
+- pred/hit
 - market/us
 - dir/down
 - reason/beta-direction
@@ -60,4 +60,10 @@ Oracle 財報重申資料中心建置時程與融資計畫不變；或 Vertiv �
 
 ## 結果與檢討
 
-尚未到期計分。
+- 計分時間：2026-12-18 07:55
+- 出場價：190.33；基準出場：SOX 10,180.03
+- 個股報酬：11.66%；基準報酬：15.75%
+- 超額報酬（excess return）：−4.09%
+- 結果：命中（hit）
+
+命中（超額報酬 -4.09%）。雖然這 5 個交易日美股半導體因 Anthropic 傳洽談 170 億美元債務買輝達晶片而強彈、費半大漲 +15.75%，連帶拉動 Vertiv 漲 +11.66%（市場 beta 很強），但融資解凍優先受惠的是晶片端而非資料中心建設設備商，相對弱勢的對手方邏輯依然成立。
