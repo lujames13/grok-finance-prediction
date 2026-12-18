@@ -1,0 +1,13 @@
+{
+  "sources": [
+    {
+      "title": "Stock market news for Dec. 18, 2026 (CNBC)",
+      "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html"
+    },
+    {
+      "title": "Palo Alto Soars 5%, Zscaler Up 7% as Wells Fargo Tips Cybersecurity as a 2027 Winner (TIKR)",
+      "url": "https://www.tikr.com/blog/palo-alto-soars-5-zscaler-up-7-as-wells-fargo-tips-cybersecurity-as-a-2027-winner"
+    }
+  ],
+  "numbers": "2026-12-18 US close: CRWD 255.14 (+5.82%), ZS 284.45 (+5.78%), PANW 487.45 (+4.61%), QQQ 677.90 (+1.57%), Nasdaq 24,888.18 (+1.92%)."
+}

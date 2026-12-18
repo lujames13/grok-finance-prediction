@@ -13,17 +13,17 @@ ref_price: 300.8
 benchmark: QQQ
 benchmark_ref: 640.57
 reasoning_type: counterparty
-status: open
-result:
-exit_price:
-benchmark_exit:
-stock_return:
-excess_return:
-scored_at:
+status: scored
+result: miss
+exit_price: 354.25
+benchmark_exit: 677.9
+stock_return: 17.77
+excess_return: 11.94
+scored_at: 2026-12-19 08:00
 tags:
 - prediction
 - conf/low
-- pred/open
+- pred/miss
 - market/us
 - dir/down
 - reason/counterparty
@@ -63,4 +63,10 @@ Nscale 宣布完成融資或由大型雲端接手專案；甲骨文財報後 AI 
 
 ## 結果與檢討
 
-尚未到期計分。
+- 計分時間：2026-12-19 08:00
+- 出場價：354.25；基準出場：QQQ 677.9
+- 個股報酬：17.77%；基準報酬：5.83%
+- 超額報酬（excess return）：11.94%
+- 結果：未中（miss）
+
+原本看空 Dell 是因 Nscale 融資延宕與 NVDA 銷售模式變動，但週三至週五 AI 伺服器與晶片情緒暴力反彈，高 beta 的 Dell 單週大漲 17.77% 遠超 QQQ（+5.83%），超額 +11.94% 導致放空失手。大盤急彈環境下押空高波動 AI 概念股風險極高。

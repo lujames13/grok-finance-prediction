@@ -13,17 +13,17 @@ ref_price: 127.53
 benchmark: SOX
 benchmark_ref: 9167.84
 reasoning_type: rotation
-status: open
-result:
-exit_price:
-benchmark_exit:
-stock_return:
-excess_return:
-scored_at:
+status: scored
+result: flat
+exit_price: 141.22
+benchmark_exit: 10194.41
+stock_return: 10.73
+excess_return: -0.46
+scored_at: 2026-12-19 08:00
 tags:
 - prediction
 - conf/low
-- pred/open
+- pred/flat
 - market/us
 - dir/down
 - reason/rotation
@@ -60,4 +60,10 @@ NVDA 12/11 收 127.53（12/10 125.57、12/7 130.87）；SOX 12/11 收 9,167.84�
 
 ## 結果與檢討
 
-尚未到期計分。
+- 計分時間：2026-12-19 08:00
+- 出場價：141.22；基準出場：SOX 10,194.41
+- 個股報酬：10.73%；基準報酬：11.20%
+- 超額報酬（excess return）：−0.46%
+- 結果：持平（flat）
+
+NVDA 週初雖偏弱，但週四在盧特尼克聽證緩解監管疑慮與 Anthropic 融資傳聞下單日暴漲 11.75%，週五再漲 2.50%，全週收 +10.73%，僅微幅落後費半（+11.20%）0.46 個百分點而判平手（flat）。高波動事件期押空核心權值股極易被單日催化逆轉。

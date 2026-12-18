@@ -13,17 +13,17 @@ ref_price: 350.8
 benchmark: SOX
 benchmark_ref: 9167.84
 reasoning_type: rotation
-status: open
-result:
-exit_price:
-benchmark_exit:
-stock_return:
-excess_return:
-scored_at:
+status: scored
+result: flat
+exit_price: 391.05
+benchmark_exit: 10194.41
+stock_return: 11.47
+excess_return: 0.28
+scored_at: 2026-12-19 08:00
 tags:
 - prediction
 - conf/low
-- pred/open
+- pred/flat
 - market/us
 - dir/up
 - reason/rotation
@@ -61,4 +61,10 @@ AVGO 收盤 12/9 316.37、12/10 322.66、12/11 350.80；SOX 12/11 9,167.84；AI 
 
 ## 結果與檢討
 
-尚未到期計分。
+- 計分時間：2026-12-19 08:00
+- 出場價：391.05；基準出場：SOX 10,194.41
+- 個股報酬：11.47%；基準報酬：11.20%
+- 超額報酬（excess return）：0.28%
+- 結果：持平（flat）
+
+Broadcom (AVGO) 財報後單週大漲 11.47%，但費半 (SOX) 同期在出口管制疑慮暫緩與 AI 融資消息帶動下也飆漲 11.20%，幾乎完全是整體半導體板塊的 beta 拉動，超額報酬僅 +0.28% 落入平手區間（flat）。
