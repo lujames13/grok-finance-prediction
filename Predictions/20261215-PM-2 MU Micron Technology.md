@@ -13,17 +13,17 @@ ref_price: 739.65
 benchmark: SOX
 benchmark_ref: 8886.08
 reasoning_type: rotation
-status: open
-result:
-exit_price:
-benchmark_exit:
-stock_return:
-excess_return:
-scored_at:
+status: scored
+result: miss
+exit_price: 800
+benchmark_exit: 10125.62
+stock_return: 8.16
+excess_return: -5.79
+scored_at: 2026-12-22 07:50
 tags:
 - prediction
 - conf/low
-- pred/open
+- pred/miss
 - market/us
 - dir/up
 - reason/rotation
@@ -61,4 +61,10 @@ MU 收盤：12/11 756.75、12/14 739.65（盤中曾 +6.6%，收 −2.3%）。SOX
 
 ## 結果與檢討
 
-尚未到期計分。
+- 計分時間：2026-12-22 07:50
+- 出場價：800；基準出場：SOX 10,125.62
+- 個股報酬：8.16%；基準報酬：13.95%
+- 超額報酬（excess return）：−5.79%
+- 結果：未中（miss）
+
+MU 財報前後一度大漲至 12/17 高點 859.81（+16.2%），絕對報酬 +8.16% 主要受大盤與財報催化帶動；但 12/18 獲利了結重挫與 12/21 續跌至 800.00，同期 SOX 大漲 +13.95%，使超額報酬轉為 −5.79% 而失手。教訓是財報利多出盡後的回吐速度極快，5 個交易日區間容易被強彈的板塊基準（β）超越。
