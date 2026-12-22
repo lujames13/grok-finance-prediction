@@ -13,17 +13,17 @@ ref_price: 415.79
 benchmark: SOX
 benchmark_ref: 8840.19
 reasoning_type: counterparty
-status: open
-result:
-exit_price:
-benchmark_exit:
-stock_return:
-excess_return:
-scored_at:
+status: scored
+result: hit
+exit_price: 475.64
+benchmark_exit: 9662.63
+stock_return: 14.39
+excess_return: 5.09
+scored_at: 2026-12-23 07:55
 tags:
 - prediction
 - conf/low
-- pred/open
+- pred/hit
 - market/us
 - dir/up
 - reason/counterparty
@@ -61,4 +61,10 @@ AMD 也被捲入對中出口調查或 12/17 盧特尼克（Lutnick）聽證點�
 
 ## 結果與檢討
 
-尚未到期計分。
+- 計分時間：2026-12-23 07:55
+- 出場價：475.64；基準出場：SOX 9,662.63
+- 個股報酬：14.39%；基準報酬：9.30%
+- 超額報酬（excess return）：5.09%
+- 結果：命中（hit）
+
+命中（超額報酬 +5.09%）。雖然 12/22 受美國晶片出口管制法案拖累單日回檔 5.80%，但窗口前段因輝達（NVDA）傳出暫停對中出貨且甲骨文（ORCL）財報強勁，資金輪動至對手方受惠股 AMD，5 個交易日累漲 14.39% 跑贏費半 SOX（+9.30%）。板塊 beta 貢獻約三分之二漲幅，但對手方邏輯本身仍帶來紮實的 +5.09% alpha。
