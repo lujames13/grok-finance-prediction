@@ -1,0 +1,17 @@
+{
+  "sources": [
+    {
+      "title": "快訊／台股慘跌1396點 台積電下挫80元至2065 (ETtoday財經雲)",
+      "url": "https://finance.ettoday.net/news/3293559"
+    },
+    {
+      "title": "China Semiconductor Association urges no illusions on U.S. S.6088 export bill (Global AI Times)",
+      "url": "https://theglobalaitimes.com/en/stories/2026-12-23/us-china-chip-clash-csia-jpm-cowos-rubin-tsmc-3d-dram/"
+    },
+    {
+      "title": "Closing Bell: U.S. Indexes Dip on Chip Fears as Oil Prices Jump (Schwab Network)",
+      "url": "https://schwabnetwork.com/articles/closing-bell-us-indexes-dip-on-chip-fears-as-oil-prices-jump"
+    }
+  ],
+  "numbers": "2026-12-23 TW close (TWSE MIS 13:30): TAIEX 37,271.13 (-1,396.36, -3.61%), 0050 87.05 (-3.40, -3.76%), 2330 2,065 (-80, -3.73%), 2603 256.5 (-3.0, -1.16%)."
+}
