@@ -13,17 +13,17 @@ ref_price: 141.22
 benchmark: QQQ
 benchmark_ref: 677.9
 reasoning_type: counterparty
-status: open
-result:
-exit_price:
-benchmark_exit:
-stock_return:
-excess_return:
-scored_at:
+status: scored
+result: flat
+exit_price: 140.81
+benchmark_exit: 677.26
+stock_return: -0.29
+excess_return: -0.2
+scored_at: 2026-12-24 08:00
 tags:
 - prediction
 - conf/low-medium
-- pred/open
+- pred/flat
 - market/us
 - dir/down
 - reason/counterparty
@@ -61,4 +61,10 @@ CNBC 與 POLITICO 12/20 報導美國參議院無異議通過全面 AI 晶片出�
 
 ## 結果與檢討
 
-尚未到期計分。
+- 計分時間：2026-12-24 08:00
+- 出場價：140.81；基準出場：QQQ 677.26
+- 個股報酬：−0.29%；基準報酬：−0.09%
+- 超額報酬（excess return）：−0.20%
+- 結果：持平（flat）
+
+判定持平（flat，超額報酬 −0.20%）：政策利空與標普降評在 12/22 確實讓輝達重挫至 134.91，但到期日 12/23 川普表態反對晶片禁令引發單日 +4.37% 急彈，把前兩天跌幅幾乎收復。事件型空單在 3 天短視窗內對政治發言高度敏感。

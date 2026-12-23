@@ -13,17 +13,17 @@ ref_price: 287.42
 benchmark: QQQ
 benchmark_ref: 638.94
 reasoning_type: rotation
-status: open
-result:
-exit_price:
-benchmark_exit:
-stock_return:
-excess_return:
-scored_at:
+status: scored
+result: miss
+exit_price: 302.65
+benchmark_exit: 677.26
+stock_return: 5.3
+excess_return: -0.7
+scored_at: 2026-12-24 08:00
 tags:
 - prediction
 - conf/low
-- pred/open
+- pred/miss
 - market/us
 - dir/up
 - reason/rotation
@@ -60,4 +60,10 @@ JBL 收 287.42（12/16，+21.0%，前日 237.56）；QQQ 638.94（12/16）。FY2
 
 ## 結果與檢討
 
-尚未到期計分。
+- 計分時間：2026-12-24 08:00
+- 出場價：302.65；基準出場：QQQ 677.26
+- 個股報酬：5.30%；基準報酬：6.00%
+- 超額報酬（excess return）：−0.70%
+- 結果：未中（miss）
+
+Jabil 財報後確有續漲（+5.30%），但同期間 QQQ 在美股反彈下大漲 +6.00%，超額報酬反而落後 −0.70%（miss）。教訓是單日暴漲 +21% 後再追多做 PEAD，若遇大盤強彈，絕對報酬雖為正卻容易跑輸基準，beta 順風並不保證 alpha。

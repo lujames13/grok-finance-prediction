@@ -13,17 +13,17 @@ ref_price: 613.57
 benchmark: QQQ
 benchmark_ref: 677.9
 reasoning_type: rotation
-status: open
-result:
-exit_price:
-benchmark_exit:
-stock_return:
-excess_return:
-scored_at:
+status: scored
+result: hit
+exit_price: 606.11
+benchmark_exit: 677.26
+stock_return: -1.22
+excess_return: -1.12
+scored_at: 2026-12-24 08:00
 tags:
 - prediction
 - conf/low-medium
-- pred/open
+- pred/hit
 - market/us
 - dir/down
 - reason/rotation
@@ -60,4 +60,10 @@ Micron 財測未達部分法人高標（700 億美元）並示警 NAND 逆風，
 
 ## 結果與檢討
 
-尚未到期計分。
+- 計分時間：2026-12-24 08:00
+- 出場價：606.11；基準出場：QQQ 677.26
+- 個股報酬：−1.22%；基準報酬：−0.09%
+- 超額報酬（excess return）：−1.12%
+- 結果：命中（hit）
+
+儲存族群補跌邏輯命中（hit）：STX 下跌 −1.22%，同期間 QQQ 幾乎持平（−0.09%），超額報酬 −1.12% 幾乎全是純 alpha、不受大盤 beta 干擾，驗證美光財報後的族群逆風會延續到原本抗跌的個股。

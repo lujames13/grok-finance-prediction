@@ -13,17 +13,17 @@ ref_price: 176.685
 benchmark: SOX
 benchmark_ref: 10180.03
 reasoning_type: counterparty
-status: open
-result:
-exit_price:
-benchmark_exit:
-stock_return:
-excess_return:
-scored_at:
+status: scored
+result: hit
+exit_price: 164.58
+benchmark_exit: 9831.26
+stock_return: -6.85
+excess_return: -3.43
+scored_at: 2026-12-24 08:00
 tags:
 - prediction
 - conf/low
-- pred/open
+- pred/hit
 - market/us
 - dir/down
 - reason/counterparty
@@ -60,4 +60,10 @@ Marvell 公布新的大型雲端／AI 客製化晶片訂單消息，或 3 個交
 
 ## 結果與檢討
 
-尚未到期計分。
+- 計分時間：2026-12-24 08:00
+- 出場價：164.58；基準出場：SOX 9,831.26
+- 個股報酬：−6.85%；基準報酬：−3.43%
+- 超額報酬（excess return）：−3.43%
+- 結果：命中（hit）
+
+對手方推理命中（hit）：缺乏直接大單催化的高 beta 股 MRVL 下跌 −6.85%，明顯跑輸費半（SOX −3.43%），超額報酬 −3.43%。這段既有半導體族群整體回檔的 beta 順風，也明確抓到跟漲股回吐幅度大於基準的 alpha。
