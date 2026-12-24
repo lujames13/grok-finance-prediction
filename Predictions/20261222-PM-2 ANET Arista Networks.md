@@ -13,17 +13,17 @@ ref_price: 230.67
 benchmark: QQQ
 benchmark_ref: 677.99
 reasoning_type: counterparty
-status: open
-result:
-exit_price:
-benchmark_exit:
-stock_return:
-excess_return:
-scored_at:
+status: scored
+result: hit
+exit_price: 234.54
+benchmark_exit: 680.84
+stock_return: 1.68
+excess_return: 1.26
+scored_at: 2026-12-25 07:55
 tags:
 - prediction
 - conf/low
-- pred/open
+- pred/hit
 - market/
 - dir/up
 - reason/counterparty
@@ -60,4 +60,10 @@ tags:
 
 ## 結果與檢討
 
-尚未到期計分。
+- 計分時間：2026-12-25 07:55
+- 出場價：234.54；基準出場：QQQ 680.84
+- 個股報酬：1.68%；基準報酬：0.42%
+- 超額報酬（excess return）：1.26%
+- 結果：命中（hit）
+
+出口管制法案的賣壓集中在半導體設備與晶片端，AI 資料中心交換器龍頭 ANET 較不受對中設備禁令直接衝擊，三日漲 1.68% 跑贏 QQQ（+0.42%）達 +1.26% 命中。QQQ 小幅上漲提供溫和 beta 順風，但主要超額仍來自資金從晶片設備轉往網通基建的結構輪動。

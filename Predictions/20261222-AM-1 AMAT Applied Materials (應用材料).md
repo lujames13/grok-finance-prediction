@@ -13,17 +13,17 @@ ref_price: 317.75
 benchmark: SOX
 benchmark_ref: 10125.62
 reasoning_type: rotation
-status: open
-result:
-exit_price:
-benchmark_exit:
-stock_return:
-excess_return:
-scored_at:
+status: scored
+result: hit
+exit_price: 297.52
+benchmark_exit: 9743.25
+stock_return: -6.37
+excess_return: -2.59
+scored_at: 2026-12-25 07:55
 tags:
 - prediction
 - conf/medium
-- pred/open
+- pred/hit
 - market/us
 - dir/down
 - reason/rotation
@@ -60,4 +60,10 @@ tags:
 
 ## 結果與檢討
 
-尚未到期計分。
+- 計分時間：2026-12-25 07:55
+- 出場價：297.52；基準出場：SOX 9,743.25
+- 個股報酬：−6.37%；基準報酬：−3.78%
+- 超額報酬（excess return）：−2.59%
+- 結果：命中（hit）
+
+美國眾議院通過 S. 6088 出口管制法案後，川普於 12/24 表態不會否決並將簽署，設備與維保管制對 AMAT 的直接衝擊大於費半整體（AMAT 三日跌 6.37% vs SOX 跌 3.78%，超額 -2.59% 命中）。雖然費半同期偏弱提供部分順風（beta），但設備股明顯領跌證明政策結構性分化成立。
