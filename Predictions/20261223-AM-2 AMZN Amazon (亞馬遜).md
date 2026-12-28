@@ -13,17 +13,17 @@ ref_price: 272.83
 benchmark: QQQ
 benchmark_ref: 669.19
 reasoning_type: counterparty
-status: open
-result:
-exit_price:
-benchmark_exit:
-stock_return:
-excess_return:
-scored_at:
+status: scored
+result: miss
+exit_price: 274.04
+benchmark_exit: 678.67
+stock_return: 0.44
+excess_return: -0.97
+scored_at: 2026-12-29 07:52 CST
 tags:
 - prediction
 - conf/low-medium
-- pred/open
+- pred/miss
 - market/us
 - dir/up
 - reason/counterparty
@@ -60,4 +60,10 @@ tags:
 
 ## 結果與檢討
 
-尚未到期計分。
+- 計分時間：2026-12-29 07:52 CST
+- 出場價：274.04；基準出場：QQQ 678.67
+- 個股報酬：0.44%；基準報酬：1.42%
+- 超額報酬（excess return）：−0.97%
+- 結果：未中（miss）
+
+AMZN 本身雖小漲 0.44%，但期間 QQQ 強彈 1.42%，導致相對超額報酬為 -0.97%。防禦型巨頭在指數反彈波段常跑輸高彈性的科技權值股，屬於風格與 beta 節奏落後。

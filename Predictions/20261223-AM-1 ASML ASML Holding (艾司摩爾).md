@@ -13,17 +13,17 @@ ref_price: 1350
 benchmark: SOX
 benchmark_ref: 9662.63
 reasoning_type: rotation
-status: open
-result:
-exit_price:
-benchmark_exit:
-stock_return:
-excess_return:
-scored_at:
+status: scored
+result: miss
+exit_price: 1402.11
+benchmark_exit: 9825.07
+stock_return: 3.86
+excess_return: 2.18
+scored_at: 2026-12-29 07:52 CST
 tags:
 - prediction
 - conf/low-medium
-- pred/open
+- pred/miss
 - market/us
 - dir/down
 - reason/rotation
@@ -60,4 +60,10 @@ tags:
 
 ## 結果與檢討
 
-尚未到期計分。
+- 計分時間：2026-12-29 07:52 CST
+- 出場價：1,402.11；基準出場：SOX 9,825.07
+- 個股報酬：3.86%；基準報酬：1.68%
+- 超額報酬（excess return）：2.18%
+- 結果：未中（miss）
+
+12/28 新報告指出 Nvidia AI 晶片與 HBM 將吃掉全球近 9% EUV 產能且 ASML 2027-2028 供不應求，直接點燃 ASML 單日急漲逾 4%（1,344.54 跳升至 1,402.11），逆轉原本看空出口管制衝擊的邏輯；失敗主因為突發基本面利多壓過政策利空，非單純大盤 beta。

@@ -13,17 +13,17 @@ ref_price: 158.67
 benchmark: QQQ
 benchmark_ref: 669.19
 reasoning_type: counterparty
-status: open
-result:
-exit_price:
-benchmark_exit:
-stock_return:
-excess_return:
-scored_at:
+status: scored
+result: flat
+exit_price: 161.4
+benchmark_exit: 678.67
+stock_return: 1.72
+excess_return: 0.3
+scored_at: 2026-12-29 07:52 CST
 tags:
 - prediction
 - conf/low-medium
-- pred/open
+- pred/flat
 - market/us
 - dir/up
 - reason/counterparty
@@ -60,4 +60,10 @@ tags:
 
 ## 結果與檢討
 
-尚未到期計分。
+- 計分時間：2026-12-29 07:52 CST
+- 出場價：161.4；基準出場：QQQ 678.67
+- 個股報酬：1.72%；基準報酬：1.42%
+- 超額報酬（excess return）：0.30%
+- 結果：持平（flat）
+
+XOM 期間上漲 1.72%，但 12/28 布蘭特原油由紅翻黑收跌 0.7%，壓縮最後一天漲幅；對照 QQQ 同期漲 1.42%，超額報酬僅 +0.30% 未達 0.5% 門檻，歸類為平盤排除。

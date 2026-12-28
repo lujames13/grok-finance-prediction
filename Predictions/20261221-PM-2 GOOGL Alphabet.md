@@ -13,17 +13,17 @@ ref_price: 282.49
 benchmark: QQQ
 benchmark_ref: 677.9
 reasoning_type: counterparty
-status: open
-result:
-exit_price:
-benchmark_exit:
-stock_return:
-excess_return:
-scored_at:
+status: scored
+result: hit
+exit_price: 290.16
+benchmark_exit: 678.67
+stock_return: 2.72
+excess_return: 2.6
+scored_at: 2026-12-29 07:52 CST
 tags:
 - prediction
 - conf/low
-- pred/open
+- pred/hit
 - market/us
 - dir/up
 - reason/counterparty
@@ -60,4 +60,10 @@ tags:
 
 ## 結果與檢討
 
-尚未到期計分。
+- 計分時間：2026-12-29 07:52 CST
+- 出場價：290.16；基準出場：QQQ 678.67
+- 個股報酬：2.72%；基準報酬：0.11%
+- 超額報酬（excess return）：2.60%
+- 結果：命中（hit）
+
+大型雲端巨頭在硬體出口管制與利率高檔環境中展現防禦與自研 TPU 優勢，GOOGL 5 日上漲 2.72% 明顯優於 QQQ（+0.11%），+2.60% 超額報酬主要來自個股基本面避險屬性而非大盤 beta。

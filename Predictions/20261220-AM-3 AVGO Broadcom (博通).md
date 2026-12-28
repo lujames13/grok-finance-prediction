@@ -13,17 +13,17 @@ ref_price: 391.05
 benchmark: SOX
 benchmark_ref: 10194.41
 reasoning_type: counterparty
-status: open
-result:
-exit_price:
-benchmark_exit:
-stock_return:
-excess_return:
-scored_at:
+status: scored
+result: hit
+exit_price: 404.12
+benchmark_exit: 9825.07
+stock_return: 3.34
+excess_return: 6.97
+scored_at: 2026-12-29 07:52 CST
 tags:
 - prediction
 - conf/low-medium
-- pred/open
+- pred/hit
 - market/us
 - dir/up
 - reason/counterparty
@@ -60,4 +60,10 @@ AVGO 12/18 close $391.05 (+0.51% on ~98.1M shares, ~3x average volume; up from $
 
 ## 結果與檢討
 
-尚未到期計分。
+- 計分時間：2026-12-29 07:52 CST
+- 出場價：404.12；基準出場：SOX 9,825.07
+- 個股報酬：3.34%；基準報酬：−3.62%
+- 超額報酬（excess return）：6.97%
+- 結果：命中（hit）
+
+對手盤邏輯大獲全勝：在美光財測偏弱與輝達出口管制爭議壓抑費半（SOX 下跌 3.62%）期間，資金明顯轉進客製化 ASIC 龍頭博通（AVGO 逆勢漲 3.34%），創造高達 +6.97% 的顯著正 alpha，與大盤方向無關。

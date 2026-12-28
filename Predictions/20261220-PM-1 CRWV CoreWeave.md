@@ -13,17 +13,17 @@ ref_price: 55.51
 benchmark: QQQ
 benchmark_ref: 677.9
 reasoning_type: counterparty
-status: open
-result:
-exit_price:
-benchmark_exit:
-stock_return:
-excess_return:
-scored_at:
+status: scored
+result: miss
+exit_price: 57.79
+benchmark_exit: 678.67
+stock_return: 4.11
+excess_return: 3.99
+scored_at: 2026-12-29 07:52 CST
 tags:
 - prediction
 - conf/low-medium
-- pred/open
+- pred/miss
 - market/us
 - dir/down
 - reason/counterparty
@@ -61,4 +61,10 @@ CNBC 12/18 報導輝達要求 AI 雲端業者審查下游終端客戶並回報�
 
 ## 結果與檢討
 
-尚未到期計分。
+- 計分時間：2026-12-29 07:52 CST
+- 出場價：57.79；基準出場：QQQ 678.67
+- 個股報酬：4.11%；基準報酬：0.11%
+- 超額報酬（excess return）：3.99%
+- 結果：未中（miss）
+
+低估高 Beta AI 雲端新創在年底量縮環境下的軋空動能；雖然合規審查與美債 5% 殖利率屬真實利空，但 CRWV 仍逆勢續漲 4.11% 跑贏 QQQ 3.99%。這並非大盤 beta 帶動，而是題材股短線籌碼強勢所致。

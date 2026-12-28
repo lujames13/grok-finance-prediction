@@ -13,17 +13,17 @@ ref_price: 255.14
 benchmark: QQQ
 benchmark_ref: 677.9
 reasoning_type: rotation
-status: open
-result:
-exit_price:
-benchmark_exit:
-stock_return:
-excess_return:
-scored_at:
+status: scored
+result: hit
+exit_price: 259.28
+benchmark_exit: 678.67
+stock_return: 1.62
+excess_return: 1.51
+scored_at: 2026-12-29 07:52 CST
 tags:
 - prediction
 - conf/low
-- pred/open
+- pred/hit
 - market/us
 - dir/up
 - reason/rotation
@@ -60,4 +60,10 @@ tags:
 
 ## 結果與檢討
 
-尚未到期計分。
+- 計分時間：2026-12-29 07:52 CST
+- 出場價：259.28；基準出場：QQQ 678.67
+- 個股報酬：1.62%；基準報酬：0.11%
+- 超額報酬（excess return）：1.51%
+- 結果：命中（hit）
+
+資金輪動至不受實體晶片出口管制影響的資安軟體邏輯成立，CRWD 5 個交易日穩步上漲 1.62%，在 QQQ 幾乎平盤（+0.11%）下繳出 +1.51% 超額報酬，屬於純正的類股選股 alpha 而非大盤 beta。
