@@ -13,17 +13,17 @@ ref_price: 771.03
 benchmark: SOX
 benchmark_ref: 9831.27
 reasoning_type: counterparty
-status: open
-result:
-exit_price:
-benchmark_exit:
-stock_return:
-excess_return:
-scored_at:
+status: scored
+result: miss
+exit_price: 712.35
+benchmark_exit: 9634.8
+stock_return: -7.61
+excess_return: -5.61
+scored_at: 2026-12-30 07:55
 tags:
 - prediction
 - conf/low-medium
-- pred/open
+- pred/miss
 - market/us
 - dir/up
 - reason/counterparty
@@ -59,4 +59,10 @@ ETNews 12/24 報導輝達對台出貨內部審查令韓系 HBM 供應鏈進入�
 
 ## 結果與檢討
 
-尚未到期計分。
+- 計分時間：2026-12-30 07:55
+- 出場價：712.35；基準出場：SOX 9,634.8
+- 個股報酬：−7.61%；基準報酬：−2.00%
+- 超額報酬（excess return）：−5.61%
+- 結果：未中（miss）
+
+美光（MU）重挫 7.61%，明顯跑輸費半（SOX −2.00%），超額報酬 −5.61% 失準。雖然美國本土 HBM 合規論點仍在，但市場焦點迅速轉向記憶體漲價趨緩預測與中國長鑫存儲（CXMT）移出五角大廈名單的競爭利空，基本面週期疑慮遠大於地緣合規溢價。

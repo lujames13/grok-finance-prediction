@@ -13,17 +13,17 @@ ref_price: 487.62
 benchmark: SOX
 benchmark_ref: 9831.26
 reasoning_type: counterparty
-status: open
-result:
-exit_price:
-benchmark_exit:
-stock_return:
-excess_return:
-scored_at:
+status: scored
+result: flat
+exit_price: 476.95
+benchmark_exit: 9634.8
+stock_return: -2.19
+excess_return: -0.19
+scored_at: 2026-12-30 07:55
 tags:
 - prediction
 - conf/low-medium
-- pred/open
+- pred/flat
 - market/us
 - dir/up
 - reason/counterparty
@@ -60,4 +60,10 @@ CNBC 12/23 報導美中貿易休戰延長 6 個月至 2027/7/10，川普亦警�
 
 ## 結果與檢討
 
-尚未到期計分。
+- 計分時間：2026-12-30 07:55
+- 出場價：476.95；基準出場：SOX 9,634.8
+- 個股報酬：−2.19%；基準報酬：−2.00%
+- 超額報酬（excess return）：−0.19%
+- 結果：持平（flat）
+
+AMD 跌 2.19%、費半（SOX）跌 2.00%，超額報酬 −0.19% 落在 ±0.5% 平手區間。這三天走勢幾乎完全由美債殖利率突破 5.06% 與出口管制法案生效帶動的費半整體回檔（beta）主導，年底量縮下個股相對輪動不明顯。

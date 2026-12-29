@@ -13,17 +13,17 @@ ref_price: 40.08
 benchmark: QQQ
 benchmark_ref: 677.26
 reasoning_type: counterparty
-status: open
-result:
-exit_price:
-benchmark_exit:
-stock_return:
-excess_return:
-scored_at:
+status: scored
+result: hit
+exit_price: 42.77
+benchmark_exit: 674.72
+stock_return: 6.71
+excess_return: 7.09
+scored_at: 2026-12-30 07:55
 tags:
 - prediction
 - conf/low
-- pred/open
+- pred/hit
 - market/us
 - dir/up
 - reason/counterparty
@@ -59,4 +59,10 @@ MP last 2026-12-23: 40.08 (12/17: 33.20, 12/18: 35.11, 12/21: 35.83, 12/22: 40.8
 
 ## 結果與檢討
 
-尚未到期計分。
+- 計分時間：2026-12-30 07:55
+- 出場價：42.77；基準出場：QQQ 674.72
+- 個股報酬：6.71%；基準報酬：−0.38%
+- 超額報酬（excess return）：7.09%
+- 結果：命中（hit）
+
+MP Materials 逆勢大漲 6.71%，遠勝 QQQ（−0.38%），超額報酬 +7.09% 命中。川普 12/27 宣布放行 AI 晶片出口管制法案自動生效後，市場對中國擴大稀土出口反制的避險需求升溫，屬純正個股事件驅動（alpha），幾乎不受科技大盤拉回影響。

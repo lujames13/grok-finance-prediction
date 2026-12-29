@@ -13,17 +13,17 @@ ref_price: 208.5
 benchmark: QQQ
 benchmark_ref: 677.26
 reasoning_type: counterparty
-status: open
-result:
-exit_price:
-benchmark_exit:
-stock_return:
-excess_return:
-scored_at:
+status: scored
+result: miss
+exit_price: 215.13
+benchmark_exit: 674.72
+stock_return: 3.18
+excess_return: 3.55
+scored_at: 2026-12-30 07:55
 tags:
 - prediction
 - conf/low-medium
-- pred/open
+- pred/miss
 - market/us
 - dir/down
 - reason/counterparty
@@ -60,4 +60,10 @@ CNBC 12/23 報導川普排除立即對伊朗動武，Brent 原油下跌 3.46% �
 
 ## 結果與檢討
 
-尚未到期計分。
+- 計分時間：2026-12-30 07:55
+- 出場價：215.13；基準出場：QQQ 674.72
+- 個股報酬：3.18%；基準報酬：−0.38%
+- 超額報酬（excess return）：3.55%
+- 結果：未中（miss）
+
+雪佛龍（CVX）逆勢漲 3.18%，而 QQQ 小跌 0.38%，超額報酬 +3.55% 失準。原本押注中東風險消退壓低油價，但 12/28 美國對古巴發動空襲重新點燃地緣風險，加上美債殖利率升破 5% 促使資金自高估值科技股撤出轉進能源防禦股，事件突變完全反轉原劇本。

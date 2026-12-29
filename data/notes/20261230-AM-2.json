@@ -1,0 +1,13 @@
+{
+  "sources": [
+    {
+      "title": "Unauthorized exfiltration from a testing environment - Google Security Blog",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+    },
+    {
+      "title": "Stock market news for Dec. 29, 2026 - CNBC",
+      "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html"
+    }
+  ],
+  "numbers": "CRWD 12/29 close 263.13 (+1.48% vs 12/28 259.28), QQQ 12/29 close 674.72 (-0.58% vs 12/28 678.67), GOOGL 12/29 close 285.55 (-1.59% vs 12/28 290.16)."
+}
