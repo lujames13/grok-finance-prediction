@@ -13,17 +13,17 @@ ref_price: 466.63
 benchmark: QQQ
 benchmark_ref: 680.84
 reasoning_type: rotation
-status: open
-result:
-exit_price:
-benchmark_exit:
-stock_return:
-excess_return:
-scored_at:
+status: scored
+result: hit
+exit_price: 462.17
+benchmark_exit: 669.63
+stock_return: -0.96
+excess_return: 0.69
+scored_at: 2026-12-31 08:10
 tags:
 - prediction
 - conf/low-medium
-- pred/open
+- pred/hit
 - market/us
 - dir/up
 - reason/rotation
@@ -60,4 +60,10 @@ MSFT close 2026-12-24: 466.63 (+1.40% vs 12/23 460.21, +3.20% vs 12/18 452.15); 
 
 ## 結果與檢討
 
-尚未到期計分。
+- 計分時間：2026-12-31 08:10
+- 出場價：462.17；基準出場：QQQ 669.63
+- 個股報酬：−0.96%；基準報酬：−1.65%
+- 超額報酬（excess return）：0.69%
+- 結果：命中（hit）
+
+命中，但幅度小：MSFT 跌 0.96%，QQQ 跌 1.65%，超額 +0.69%，接近平手門檻。軟體股比硬體和半導體抗跌的邏輯成立，但絕對報酬仍是負的，代表在跌勢中避風港也只是少跌。

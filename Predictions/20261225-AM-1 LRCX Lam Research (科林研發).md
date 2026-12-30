@@ -13,17 +13,17 @@ ref_price: 179.05
 benchmark: SOX
 benchmark_ref: 9743.25
 reasoning_type: rotation
-status: open
-result:
-exit_price:
-benchmark_exit:
-stock_return:
-excess_return:
-scored_at:
+status: scored
+result: miss
+exit_price: 175.84
+benchmark_exit: 9491.35
+stock_return: -1.79
+excess_return: 0.79
+scored_at: 2026-12-31 08:10
 tags:
 - prediction
 - conf/low-medium
-- pred/open
+- pred/miss
 - market/us
 - dir/down
 - reason/rotation
@@ -60,4 +60,10 @@ tags:
 
 ## 結果與檢討
 
-尚未到期計分。
+- 計分時間：2026-12-31 08:10
+- 出場價：175.84；基準出場：SOX 9,491.35
+- 個股報酬：−1.79%；基準報酬：−2.59%
+- 超額報酬（excess return）：0.79%
+- 結果：未中（miss）
+
+方向對、相對錯：LRCX 12/24→12/30 跌 1.79%，但費半同期跌 2.59%，LRCX 反而抗跌（超額 +0.79%）。出口管制利空在 12/24 前已大致反映，之後的下跌主要是 Fed 偏鷹帶動的整體半導體 beta，設備股並沒有額外受罰。

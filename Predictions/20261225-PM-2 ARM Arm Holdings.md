@@ -13,17 +13,17 @@ ref_price: 184.79
 benchmark: SOX
 benchmark_ref: 9743.25
 reasoning_type: rotation
-status: open
-result:
-exit_price:
-benchmark_exit:
-stock_return:
-excess_return:
-scored_at:
+status: scored
+result: hit
+exit_price: 175.4
+benchmark_exit: 9491.35
+stock_return: -5.08
+excess_return: -2.5
+scored_at: 2026-12-31 08:10
 tags:
 - prediction
 - conf/low
-- pred/open
+- pred/hit
 - market/us
 - dir/down
 - reason/rotation
@@ -60,4 +60,10 @@ tags:
 
 ## 結果與檢討
 
-尚未到期計分。
+- 計分時間：2026-12-31 08:10
+- 出場價：175.4；基準出場：SOX 9,491.35
+- 個股報酬：−5.08%；基準報酬：−2.59%
+- 超額報酬（excess return）：−2.50%
+- 結果：命中（hit）
+
+命中：ARM 跌 5.08%，費半跌 2.59%，超額 −2.50%。殖利率上升加上 Fed 會議紀要偏鷹，高本益比 (P/E) 股票跌得最重。命中的主因是高估值股在升息擔憂下的高 beta，而不是中國業務這條線。

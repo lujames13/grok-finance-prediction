@@ -13,17 +13,17 @@ ref_price: 164.86
 benchmark: SOX
 benchmark_ref: 9743.25
 reasoning_type: rotation
-status: open
-result:
-exit_price:
-benchmark_exit:
-stock_return:
-excess_return:
-scored_at:
+status: scored
+result: flat
+exit_price: 160.38
+benchmark_exit: 9491.35
+stock_return: -2.72
+excess_return: -0.13
+scored_at: 2026-12-31 08:10
 tags:
 - prediction
 - conf/low-medium
-- pred/open
+- pred/flat
 - market/us
 - dir/down
 - reason/rotation
@@ -60,4 +60,10 @@ QCOM close 2026-12-24: 164.86 (+0.41% vs 12/23 164.19); SOX close 2026-12-24: 97
 
 ## 結果與檢討
 
-尚未到期計分。
+- 計分時間：2026-12-31 08:10
+- 出場價：160.38；基準出場：SOX 9,491.35
+- 個股報酬：−2.72%；基準報酬：−2.59%
+- 超額報酬（excess return）：−0.13%
+- 結果：持平（flat）
+
+平手：QCOM 跌 2.72%，費半跌 2.59%，超額只有 −0.13%。中國的反制措施沒有進一步升級，QCOM 基本上跟著大盤 beta 走，沒有出現中國曝險帶來的額外跌幅。

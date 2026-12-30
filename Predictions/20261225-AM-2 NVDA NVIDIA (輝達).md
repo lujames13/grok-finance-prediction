@@ -13,17 +13,17 @@ ref_price: 141.83
 benchmark: SOX
 benchmark_ref: 9743.25
 reasoning_type: rotation
-status: open
-result:
-exit_price:
-benchmark_exit:
-stock_return:
-excess_return:
-scored_at:
+status: scored
+result: miss
+exit_price: 136.67
+benchmark_exit: 9491.35
+stock_return: -3.64
+excess_return: -1.05
+scored_at: 2026-12-31 08:10
 tags:
 - prediction
 - conf/low-medium
-- pred/open
+- pred/miss
 - market/us
 - dir/up
 - reason/rotation
@@ -60,4 +60,10 @@ SpaceX 或輝達否認大額採購報導，或川普簽署法案時對輝達銷�
 
 ## 結果與檢討
 
-尚未到期計分。
+- 計分時間：2026-12-31 08:10
+- 出場價：136.67；基準出場：SOX 9,491.35
+- 個股報酬：−3.64%；基準報酬：−2.59%
+- 超額報酬（excess return）：−1.05%
+- 結果：未中（miss）
+
+失準：NVDA 跌 3.64%，比費半多跌 1.05%。做多理由靠的是未經證實的 SpaceX 大單傳聞，但輝達晶片流入中國的醜聞，以及 ECMA 法案將在 1/1 生效，才是主導股價的因素。用未證實的傳聞對抗已確定的政策利空，勝算偏低。
