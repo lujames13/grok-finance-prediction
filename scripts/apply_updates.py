@@ -80,6 +80,8 @@ def main() -> None:
             continue
         notes = a.pop("notes", None)
         row = {k: a.get(k, "") for k in fields}
+        if not row.get("status"):
+            row["status"] = "open"
         rows.append(row)
         by_id[row["id"]] = row
         if notes:
