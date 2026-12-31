@@ -13,17 +13,17 @@ ref_price: 141.83
 benchmark: QQQ
 benchmark_ref: 680.84
 reasoning_type: rotation
-status: open
-result:
-exit_price:
-benchmark_exit:
-stock_return:
-excess_return:
-scored_at:
+status: scored
+result: hit
+exit_price: 134.85
+benchmark_exit: 662.52
+stock_return: -4.92
+excess_return: -2.23
+scored_at: 2027-01-01 07:55
 tags:
 - prediction
 - conf/low-medium
-- pred/open
+- pred/hit
 - market/us
 - dir/down
 - reason/rotation
@@ -60,4 +60,10 @@ tags:
 
 ## 結果與檢討
 
-尚未到期計分。
+- 計分時間：2027-01-01 07:55
+- 出場價：134.85；基準出場：QQQ 662.52
+- 個股報酬：−4.92%；基準報酬：−2.69%
+- 超額報酬（excess return）：−2.23%
+- 結果：命中（hit）
+
+命中，但大部分是市場方向（beta）：同期 QQQ 也跌 2.69%，輝達跌 4.92%，超額報酬約 −2.2%。真正的 alpha 來自出口管制法案生效前的政策點名風險，加上 Megaspeed／新加坡晶片調查的消息持續發酵；遇到單一公司被點名的利空，相對大盤偏弱的判斷比較可靠。

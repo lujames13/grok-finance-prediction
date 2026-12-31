@@ -9,5 +9,6 @@
       "url": "https://www.eversheds-sutherland.com/en/global/insights/congress-codifies-ai-chip-export-controls-what-the-export-controls-modernization-act-of"
     }
   ],
-  "numbers": "2026-12-24 US close (Yahoo): NVDA 141.83, QQQ 680.84; 2026-12-28 pre-open futures: NQ=F 28,047.5 (vs 12/24 28,272.5, -0.80%), ES=F 7,465.0 (vs 12/24 7,494.25, -0.39%)."
+  "numbers": "2026-12-24 US close (Yahoo): NVDA 141.83, QQQ 680.84; 2026-12-28 pre-open futures: NQ=F 28,047.5 (vs 12/24 28,272.5, -0.80%), ES=F 7,465.0 (vs 12/24 7,494.25, -0.39%).",
+  "lesson": "命中，但大部分是市場方向（beta）：同期 QQQ 也跌 2.69%，輝達跌 4.92%，超額報酬約 −2.2%。真正的 alpha 來自出口管制法案生效前的政策點名風險，加上 Megaspeed／新加坡晶片調查的消息持續發酵；遇到單一公司被點名的利空，相對大盤偏弱的判斷比較可靠。"
 }
